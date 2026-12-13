@@ -7,13 +7,13 @@
   <meta name="theme-color" content="#0284c7">
   <link rel="canonical" href="https://fuel.nvos.com.ua/">
   <title>Fuel Counter — Smart Fuel, Maintenance & Expense Tracker</title>
-  <meta name="description" content="Track vehicle fill-ups, electric charging, maintenance costs, and mileage with Fuel Counter. Fast, offline-first, Android home screen widgets, multi-currency support, and completely private.">
+  <meta name="description" content="Track vehicle fill-ups, electric charging, maintenance costs, and mileage with Fuel Counter. Fast, offline-first, service reminders, import from other apps, Android home screen widgets, multi-currency support, and completely private.">
   <meta name="google-site-verification" content="M9VScI9rZ5za9ClM5p6VeEybh1wNSbTqZAh_DBUgjX8" />
 
   <!-- Open Graph / Social Media -->
   <meta property="og:site_name" content="Fuel Counter">
   <meta property="og:title" content="Fuel Counter — Smart Fuel, Maintenance & Expense Tracker">
-  <meta property="og:description" content="Track vehicle fill-ups, electric charging, maintenance costs, and mileage with Fuel Counter. Fast, offline-first, Android home screen widgets, multi-currency support, and completely private.">
+  <meta property="og:description" content="Track vehicle fill-ups, electric charging, maintenance costs, and mileage with Fuel Counter. Fast, offline-first, service reminders, import from other apps, Android home screen widgets, multi-currency support, and completely private.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://fuel.nvos.com.ua/">
   <meta property="og:locale" content="en_US">
@@ -25,7 +25,7 @@
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Fuel Counter — Smart Fuel, Maintenance & Expense Tracker">
-  <meta name="twitter:description" content="Track vehicle fill-ups, electric charging, maintenance costs, and mileage with Fuel Counter. Fast, offline-first, Android home screen widgets, multi-currency support, and completely private.">
+  <meta name="twitter:description" content="Track vehicle fill-ups, electric charging, maintenance costs, and mileage with Fuel Counter. Fast, offline-first, service reminders, import from other apps, Android home screen widgets, multi-currency support, and completely private.">
   <meta name="twitter:image" content="https://fuel.nvos.com.ua/assets/icon-512.png">
 
   <!-- Structured Data (JSON-LD) -->
@@ -54,7 +54,7 @@
         },
         "url": "https://fuel.nvos.com.ua/",
         "installUrl": "https://play.google.com/store/apps/details?id=com.nvos.fuelcounter",
-        "description": "Track vehicle fill-ups, electric charging, maintenance costs, and mileage across multiple currencies with Fuel Counter. Fast, offline-first, and private.",
+        "description": "Track vehicle fill-ups, electric charging, maintenance costs, and mileage across multiple currencies with Fuel Counter. Service reminders, import from other fuel trackers, PDF/Excel/CSV reports. Fast, offline-first, and private.",
         "image": "https://fuel.nvos.com.ua/assets/icon-512.png"
       }
     ]
@@ -68,6 +68,7 @@
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/i18n.js"></script>
   <style>
     .no-scrollbar::-webkit-scrollbar {
       display: none;
@@ -88,14 +89,26 @@
         <span class="font-bold text-lg text-slate-900 tracking-tight">Fuel Counter</span>
       </a>
       <nav class="flex items-center gap-6 text-sm font-medium text-slate-600">
-        <a href="#features" class="hover:text-sky-600 transition-colors hidden sm:inline-block">Features</a>
-        <a href="#screenshots" class="hover:text-sky-600 transition-colors hidden sm:inline-block">Screenshots</a>
-        <a href="#charts" class="hover:text-sky-600 transition-colors hidden sm:inline-block">Charts</a>
-        <a href="#widgets" class="hover:text-sky-600 transition-colors hidden sm:inline-block">Widgets</a>
-        <a href="#travel" class="hover:text-sky-600 transition-colors hidden sm:inline-block">Road Trips</a>
-        <a href="#contact" class="hover:text-sky-600 transition-colors hidden sm:inline-block">Contact</a>
-        <a href="privacy-policy.html" class="hover:text-sky-600 transition-colors">Privacy Policy</a>
-        <a href="terms.html" class="hover:text-sky-600 transition-colors">Terms</a>
+        <a href="#features" class="hover:text-sky-600 transition-colors hidden md:inline-block">Features</a>
+        <a href="#screenshots" class="hover:text-sky-600 transition-colors hidden md:inline-block">Screenshots</a>
+        <a href="#charts" class="hover:text-sky-600 transition-colors hidden md:inline-block">Charts</a>
+        <a href="#widgets" class="hover:text-sky-600 transition-colors hidden md:inline-block">Widgets</a>
+        <a href="#travel" class="hover:text-sky-600 transition-colors hidden md:inline-block">Road Trips</a>
+        <a href="#contact" class="hover:text-sky-600 transition-colors hidden md:inline-block">Contact</a>
+        <a href="privacy-policy.html" class="hover:text-sky-600 transition-colors hidden xl:inline-block">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-sky-600 transition-colors hidden xl:inline-block">Terms</a>
+        <select id="lang-select" aria-label="Language" class="text-sm bg-white border border-slate-200 rounded-lg px-2 py-1.5 text-slate-700 hover:border-sky-300 focus:outline-none focus:ring-2 focus:ring-sky-400 cursor-pointer">
+          <option value="en">English</option>
+          <option value="uk">Українська</option>
+          <option value="de">Deutsch</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+          <option value="it">Italiano</option>
+          <option value="pl">Polski</option>
+          <option value="pt">Português</option>
+          <option value="tr">Türkçe</option>
+          <option value="hi">हिन्दी</option>
+        </select>
       </nav>
     </div>
   </header>
@@ -178,7 +191,7 @@
           </div>
           <h3 class="text-lg font-semibold text-slate-900 mb-2">Custom Categories &amp; Icons</h3>
           <p class="text-slate-600 text-sm leading-relaxed">
-            Create custom expense categories tailored to your needs. Choose from a rich Lucide icon library, customize color palettes, and archive inactive categories anytime.
+            Create custom expense categories tailored to your needs (two are free, unlimited with PRO). Choose from a rich Lucide icon library, customize color palettes, and archive inactive categories anytime.
           </p>
         </div>
 
@@ -204,7 +217,7 @@
           </div>
           <h3 class="text-lg font-semibold text-slate-900 mb-2">Multi-Vehicle Garage</h3>
           <p class="text-slate-600 text-sm leading-relaxed">
-            Manage multiple cars and motorcycles in a single profile. Switch between vehicles with one tap and track each independently with dedicated fuel preferences.
+            Manage cars and motorcycles in a single profile (one vehicle is free, unlimited with PRO). Switch between vehicles with one tap and track each independently with dedicated fuel preferences.
           </p>
         </div>
 
@@ -230,7 +243,7 @@
           </div>
           <h3 class="text-lg font-semibold text-slate-900 mb-2">Google Drive Bidirectional Sync</h3>
           <p class="text-slate-600 text-sm leading-relaxed">
-            Bidirectional cloud sync keeps your database safe on your private Google Drive with seamless two-way diff-merge across devices and zero third-party databases.
+            Bidirectional cloud sync keeps your database safe on your private Google Drive with seamless two-way diff-merge across devices and zero third-party databases. An automatic daily safety copy is also kept privately on your device.
           </p>
         </div>
 
@@ -257,6 +270,84 @@
           <h3 class="text-lg font-semibold text-slate-900 mb-2">Road Trips &amp; Multi-Currency</h3>
           <p class="text-slate-600 text-sm leading-relaxed">
             Record fill-ups in local currencies (EUR, PLN, USD, and 160+ others). History preserves exact receipts, while overall stats and monthly totals automatically convert to your base currency offline.
+          </p>
+        </div>
+
+        <!-- Feature 10 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-sky-300 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900 mb-2">Service, Insurance &amp; Payment Reminders</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Never miss an oil change, inspection, insurance renewal or loan payment. Set reminders by date, by mileage, or whichever comes first &mdash; with one-tap templates and smart mileage forecasts. One reminder is free, unlimited with PRO. Notifications are scheduled on your device, work offline and never leave your phone.
+          </p>
+        </div>
+
+        <!-- Feature 11 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-sky-300 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-teal-100 text-teal-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900 mb-2">Import from Other Apps</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Switching from another tracker? Bring your full history from Fuelio, My Car, Drivvo, Fuelmeter, Spritmonitor, Fuel Manager, aCar, Fuelly or Simply Auto &mdash; or map any CSV file yourself. Preview everything first, then merge with your data or replace it. Import is free, and files are read on your device only.
+          </p>
+        </div>
+
+        <!-- Feature 12 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-sky-300 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900 mb-2">PDF, Excel &amp; CSV Reports</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Export detailed or minimalist expense reports for any period, vehicle and category &mdash; ready for tax records, company reimbursement or selling your car with a full service history. Available with Fuel Counter PRO.
+          </p>
+        </div>
+
+        <!-- Feature 13 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-sky-300 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-fuchsia-100 text-fuchsia-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900 mb-2">Tablets &amp; Foldables</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            An adaptive layout for larger screens: a side navigation rail, two-column dashboards, and centered dialogs that make the most of tablets, foldable phones and split-screen mode.
+          </p>
+        </div>
+
+        <!-- Feature 14 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-sky-300 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-lime-100 text-lime-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3.5 18.129" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900 mb-2">10 Languages</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Available in English, Ukrainian, German, Spanish, French, Italian, Polish, Portuguese, Turkish and Hindi, with units (km/mi, L/gal, mpg, L/100 km) and currency formats that follow your region.
+          </p>
+        </div>
+
+        <!-- Feature 15 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-sky-300 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-yellow-100 text-yellow-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900 mb-2">Free &amp; Fuel Counter PRO</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            The app is free to download and use, supported by ads. Fuel Counter PRO (monthly, yearly or one-time lifetime purchase) removes ads and unlocks unlimited vehicles, custom categories and reminders, the full chart history and report export.
           </p>
         </div>
       </div>
@@ -306,7 +397,7 @@
         <!-- Slide 1 -->
         <div class="gallery-item flex-none w-[260px] sm:w-[280px] snap-center group cursor-pointer" data-index="0">
           <div class="relative rounded-2xl sm:rounded-3xl shadow-md group-hover:shadow-xl transition-all duration-300 overflow-hidden border border-slate-200/90 group-hover:border-sky-400 bg-slate-900">
-            <img src="assets/screenshots/01_home_ice_eu.png" alt="Everything at a glance - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
+            <img src="assets/screenshots/en/01_home_ice.png" data-shot="01_home_ice" alt="Everything at a glance - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-4">
               <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/90 text-slate-900 text-xs font-semibold backdrop-blur-sm shadow-md">
                 <svg class="w-3.5 h-3.5 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
@@ -324,7 +415,7 @@
         <!-- Slide 2 -->
         <div class="gallery-item flex-none w-[260px] sm:w-[280px] snap-center group cursor-pointer" data-index="1">
           <div class="relative rounded-2xl sm:rounded-3xl shadow-md group-hover:shadow-xl transition-all duration-300 overflow-hidden border border-slate-200/90 group-hover:border-sky-400 bg-slate-900">
-            <img src="assets/screenshots/02_home_ev_eu.png" alt="Full EV and PHEV Support - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
+            <img src="assets/screenshots/en/02_home_ev.png" data-shot="02_home_ev" alt="Full EV and PHEV Support - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-4">
               <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/90 text-slate-900 text-xs font-semibold backdrop-blur-sm shadow-md">
                 <svg class="w-3.5 h-3.5 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
@@ -342,7 +433,7 @@
         <!-- Slide 3 -->
         <div class="gallery-item flex-none w-[260px] sm:w-[280px] snap-center group cursor-pointer" data-index="2">
           <div class="relative rounded-2xl sm:rounded-3xl shadow-md group-hover:shadow-xl transition-all duration-300 overflow-hidden border border-slate-200/90 group-hover:border-sky-400 bg-slate-900">
-            <img src="assets/screenshots/03_add_vehicle_eu.png" alt="All vehicles in one place - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
+            <img src="assets/screenshots/en/03_add_vehicle.png" data-shot="03_add_vehicle" alt="All vehicles in one place - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-4">
               <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/90 text-slate-900 text-xs font-semibold backdrop-blur-sm shadow-md">
                 <svg class="w-3.5 h-3.5 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
@@ -360,7 +451,7 @@
         <!-- Slide 4 -->
         <div class="gallery-item flex-none w-[260px] sm:w-[280px] snap-center group cursor-pointer" data-index="3">
           <div class="relative rounded-2xl sm:rounded-3xl shadow-md group-hover:shadow-xl transition-all duration-300 overflow-hidden border border-slate-200/90 group-hover:border-sky-400 bg-slate-900">
-            <img src="assets/screenshots/04_add_refuel_eu.png" alt="Log fuel in seconds - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
+            <img src="assets/screenshots/en/04_add_refuel.png" data-shot="04_add_refuel" alt="Log fuel in seconds - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-4">
               <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/90 text-slate-900 text-xs font-semibold backdrop-blur-sm shadow-md">
                 <svg class="w-3.5 h-3.5 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
@@ -378,7 +469,7 @@
         <!-- Slide 5 -->
         <div class="gallery-item flex-none w-[260px] sm:w-[280px] snap-center group cursor-pointer" data-index="4">
           <div class="relative rounded-2xl sm:rounded-3xl shadow-md group-hover:shadow-xl transition-all duration-300 overflow-hidden border border-slate-200/90 group-hover:border-sky-400 bg-slate-900">
-            <img src="assets/screenshots/05_stats_eu.png" alt="Deep stats and smart forecast - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
+            <img src="assets/screenshots/en/05_stats.png" data-shot="05_stats" alt="Deep stats and smart forecast - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-4">
               <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/90 text-slate-900 text-xs font-semibold backdrop-blur-sm shadow-md">
                 <svg class="w-3.5 h-3.5 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
@@ -396,7 +487,7 @@
         <!-- Slide 6 -->
         <div class="gallery-item flex-none w-[260px] sm:w-[280px] snap-center group cursor-pointer" data-index="5">
           <div class="relative rounded-2xl sm:rounded-3xl shadow-md group-hover:shadow-xl transition-all duration-300 overflow-hidden border border-slate-200/90 group-hover:border-sky-400 bg-slate-900">
-            <img src="assets/screenshots/06_refuel_history_eu.png" alt="Complete expense history - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
+            <img src="assets/screenshots/en/06_refuel_history.png" data-shot="06_refuel_history" alt="Complete expense history - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-4">
               <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/90 text-slate-900 text-xs font-semibold backdrop-blur-sm shadow-md">
                 <svg class="w-3.5 h-3.5 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
@@ -414,7 +505,7 @@
         <!-- Slide 7 -->
         <div class="gallery-item flex-none w-[260px] sm:w-[280px] snap-center group cursor-pointer" data-index="6">
           <div class="relative rounded-2xl sm:rounded-3xl shadow-md group-hover:shadow-xl transition-all duration-300 overflow-hidden border border-slate-200/90 group-hover:border-sky-400 bg-slate-900">
-            <img src="assets/screenshots/07_charts_eu.png" alt="Visual trends and dynamics - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
+            <img src="assets/screenshots/en/07_charts.png" data-shot="07_charts" alt="Visual trends and dynamics - Fuel Counter" loading="lazy" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500">
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-4">
               <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/90 text-slate-900 text-xs font-semibold backdrop-blur-sm shadow-md">
                 <svg class="w-3.5 h-3.5 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
@@ -716,58 +807,26 @@
       const items = Array.from(document.querySelectorAll('.gallery-item'));
       const dotsContainer = document.getElementById('gallery-dots');
 
-      const slidesData = [
-        {
-          src: 'assets/screenshots/01_home_ice_eu.png',
-          badge: 'Smart Tracking',
-          title: 'Everything at a glance',
-          subtitle: 'Effortless fuel logging and vehicle expense tracking'
-        },
-        {
-          src: 'assets/screenshots/02_home_ev_eu.png',
-          badge: 'EV & Hybrids',
-          title: 'Full EV & PHEV Support',
-          subtitle: 'Track battery charges, kWh consumption, and costs'
-        },
-        {
-          src: 'assets/screenshots/03_add_vehicle_eu.png',
-          badge: 'Garage',
-          title: 'All vehicles in one place',
-          subtitle: 'Manage cars, motorcycles, and all types of powertrains'
-        },
-        {
-          src: 'assets/screenshots/04_add_refuel_eu.png',
-          badge: 'Quick Entry',
-          title: 'Log fuel in seconds',
-          subtitle: 'Intuitive and distraction-free entry right at the pump'
-        },
-        {
-          src: 'assets/screenshots/05_stats_eu.png',
-          badge: 'Analytics',
-          title: 'Deep stats & smart forecast',
-          subtitle: 'Price trends, cost breakdowns, and predicted next refuel date'
-        },
-        {
-          src: 'assets/screenshots/06_refuel_history_eu.png',
-          badge: 'History',
-          title: 'Complete expense history',
-          subtitle: 'Monthly grouping, total sums, and detailed log records'
-        },
-        {
-          src: 'assets/screenshots/07_charts_eu.png',
-          badge: 'Interactive Charts',
-          title: 'Visual trends & dynamics',
-          subtitle: 'Detailed charts for fuel consumption, price trends, and monthly costs'
-        }
-      ];
+      const tr = (text, params) => (window.fcI18n ? window.fcI18n.t(text, params) : text.replace('{n}', params && params.n));
+
+      // Slide texts are read from the (translated) cards so the lightbox always matches the page language
+      const slideData = (i) => {
+        const item = items[i];
+        return {
+          src: item.querySelector('img').src,
+          badge: item.querySelector('span.uppercase').textContent,
+          title: item.querySelector('h3').textContent,
+          subtitle: item.querySelector('p').textContent
+        };
+      };
 
       // Build dot indicators
-      slidesData.forEach((_, i) => {
+      items.forEach((_, i) => {
         const dot = document.createElement('button');
         dot.className = `h-2 rounded-full transition-all duration-300 cursor-pointer ${
           i === 0 ? 'w-7 bg-sky-600' : 'w-2 bg-slate-300 hover:bg-slate-400'
         }`;
-        dot.setAttribute('aria-label', `Go to screenshot ${i + 1}`);
+        dot.setAttribute('aria-label', tr('Go to screenshot {n}', { n: i + 1 }));
         dot.addEventListener('click', () => {
           items[i]?.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
         });
@@ -816,6 +875,13 @@
         });
       }
 
+      document.addEventListener('fc:langchange', () => {
+        Array.from(dotsContainer.children).forEach((dot, i) => dot.setAttribute('aria-label', tr('Go to screenshot {n}', { n: i + 1 })));
+        items.forEach((item) => {
+          item.querySelector('img').alt = item.querySelector('h3').textContent + ' - Fuel Counter';
+        });
+      });
+
       // Lightbox modal logic
       const lightbox = document.getElementById('lightbox');
       const lightboxImg = document.getElementById('lightbox-img');
@@ -830,10 +896,10 @@
       let currentIndex = 0;
 
       function showLightbox(idx) {
-        currentIndex = (idx + slidesData.length) % slidesData.length;
-        const data = slidesData[currentIndex];
+        currentIndex = (idx + items.length) % items.length;
+        const data = slideData(currentIndex);
         lightboxImg.src = data.src;
-        lightboxCounter.textContent = `${currentIndex + 1} / ${slidesData.length}`;
+        lightboxCounter.textContent = `${currentIndex + 1} / ${items.length}`;
         lightboxBadge.textContent = data.badge;
         lightboxTitle.textContent = data.title;
         lightboxSubtitle.textContent = data.subtitle;
