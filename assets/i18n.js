@@ -9,7 +9,7 @@
 (function () {
   'use strict';
 
-  var SUPPORTED = ['en', 'uk', 'de', 'es', 'fr', 'it', 'pl', 'pt', 'tr', 'hi'];
+  var SUPPORTED = ['en', 'uk', 'de', 'es', 'fr', 'it', 'pl', 'pt', 'tr', 'hi', 'ro', 'nl', 'ja', 'cs', 'sv'];
   var STORAGE_KEY = 'fc_lang';
   var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, SVG: 1, TEXTAREA: 1, OPTION: 1 };
   var ATTRS = ['alt', 'aria-label', 'title'];

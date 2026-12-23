@@ -86,9 +86,9 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3 group">
         <img src="assets/icon-192.png" alt="Fuel Counter Logo" class="w-9 h-9 rounded-xl shadow-sm group-hover:scale-105 transition-transform">
-        <span class="font-bold text-lg text-slate-900 tracking-tight">Fuel Counter</span>
+        <span class="font-bold text-lg text-slate-900 tracking-tight whitespace-nowrap">Fuel Counter</span>
       </a>
-      <nav class="flex items-center gap-6 text-sm font-medium text-slate-600">
+      <nav class="flex items-center gap-3 lg:gap-6 text-sm font-medium text-slate-600 whitespace-nowrap">
         <a href="#features" class="hover:text-sky-600 transition-colors hidden md:inline-block">Features</a>
         <a href="#screenshots" class="hover:text-sky-600 transition-colors hidden md:inline-block">Screenshots</a>
         <a href="#charts" class="hover:text-sky-600 transition-colors hidden md:inline-block">Charts</a>
@@ -108,6 +108,11 @@
           <option value="pt">Português</option>
           <option value="tr">Türkçe</option>
           <option value="hi">हिन्दी</option>
+          <option value="ro">Română</option>
+          <option value="nl">Nederlands</option>
+          <option value="ja">日本語</option>
+          <option value="cs">Čeština</option>
+          <option value="sv">Svenska</option>
         </select>
       </nav>
     </div>
@@ -165,7 +170,7 @@
           </div>
           <h3 class="text-lg font-semibold text-slate-900 mb-2">Fuel &amp; EV Charging</h3>
           <p class="text-slate-600 text-sm leading-relaxed">
-            Record fill-ups (Petrol, Diesel, LPG) and EV charging (kWh). Plug-in hybrid (PHEV) vehicles support both fuel and electric modes with separate consumption metrics.
+            Record fill-ups (petrol, diesel, LPG, CNG, hydrogen) and EV charging (kWh). Dual-fuel cars with an LPG or CNG tank and plug-in hybrids (PHEV) get separate consumption metrics for each energy source, with fuel grades that match your region.
           </p>
         </div>
 
@@ -269,7 +274,7 @@
           </div>
           <h3 class="text-lg font-semibold text-slate-900 mb-2">Road Trips &amp; Multi-Currency</h3>
           <p class="text-slate-600 text-sm leading-relaxed">
-            Record fill-ups in local currencies (EUR, PLN, USD, and 160+ others). History preserves exact receipts, while overall stats and monthly totals automatically convert to your base currency offline.
+            Record fill-ups in local currencies (EUR, PLN, USD, and 140+ others). History preserves exact receipts, while overall stats and monthly totals automatically convert to your base currency offline.
           </p>
         </div>
 
@@ -327,18 +332,57 @@
 
         <!-- Feature 14 -->
         <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-sky-300 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900 mb-2">Archive Sold Vehicles</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Sold or retired a car? Move it to the archive: the full history and statistics stay, its reminders pause, and your active list stays tidy. Viewing and restoring archived vehicles is part of PRO.
+          </p>
+        </div>
+
+        <!-- Feature 15 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-sky-300 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900 mb-2">Smart Forecast &amp; Records</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            See the expected date of your next fill-up, projected monthly and yearly costs, the range and price of a full tank, and your personal records: best and worst consumption and the longest distance on one tank.
+          </p>
+        </div>
+
+        <!-- Feature 16 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-sky-300 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900 mb-2">Planned Expenses &amp; Search</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Add upcoming insurance or tax payments in advance &mdash; they count in statistics only when the date arrives. Find any expense in seconds by category, title, place or comment.
+          </p>
+        </div>
+
+        <!-- Feature 17 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-sky-300 transition-colors">
           <div class="w-12 h-12 rounded-xl bg-lime-100 text-lime-600 flex items-center justify-center mb-4">
             <svg class="w-6 h-6 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3.5 18.129" />
             </svg>
           </div>
-          <h3 class="text-lg font-semibold text-slate-900 mb-2">10 Languages</h3>
+          <h3 class="text-lg font-semibold text-slate-900 mb-2">15 Languages</h3>
           <p class="text-slate-600 text-sm leading-relaxed">
-            Available in English, Ukrainian, German, Spanish, French, Italian, Polish, Portuguese, Turkish and Hindi, with units (km/mi, L/gal, mpg, L/100 km) and currency formats that follow your region.
+            Available in English, Ukrainian, German, Spanish, French, Italian, Polish, Portuguese, Turkish, Hindi, Romanian, Dutch, Japanese, Czech and Swedish, with units (km/mi, L/gal, mpg, L/100 km) and currency formats that follow your region.
           </p>
         </div>
 
-        <!-- Feature 15 -->
+        <!-- Feature 18 -->
         <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-sky-300 transition-colors">
           <div class="w-12 h-12 rounded-xl bg-yellow-100 text-yellow-600 flex items-center justify-center mb-4">
             <svg class="w-6 h-6 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="2">
@@ -715,7 +759,7 @@
             </div>
             <h3 class="font-semibold text-white text-base mb-1.5">Zero Roaming Needed</h3>
             <p class="text-slate-300 text-sm leading-relaxed">
-              Exchange rates for 160+ currencies are stored right inside your local SQLite database. Everything works seamlessly on highways and mountain passes without internet.
+              Exchange rates for 150+ currencies are stored right inside your local SQLite database. Everything works seamlessly on highways and mountain passes without internet.
             </p>
           </div>
         </div>
