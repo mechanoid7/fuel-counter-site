@@ -9,7 +9,7 @@
 (function () {
   'use strict';
 
-  var SUPPORTED = ['en', 'uk', 'de', 'es', 'fr', 'it', 'pl', 'pt', 'tr', 'hi', 'ro', 'nl', 'ja', 'cs', 'sv'];
+  var SUPPORTED = ['en', 'uk', 'de', 'es', 'fr', 'it', 'pl', 'pt', 'tr', 'hi', 'ro', 'nl', 'ja', 'cs', 'sv', 'hu', 'sk', 'fi', 'da', 'nb'];
   var STORAGE_KEY = 'fc_lang';
   var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, SVG: 1, TEXTAREA: 1, OPTION: 1 };
   var ATTRS = ['alt', 'aria-label', 'title'];
@@ -30,6 +30,7 @@
     var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
     for (var i = 0; i < list.length; i++) {
       var code = String(list[i]).toLowerCase().split('-')[0];
+      if (code === 'no' || code === 'nn') code = 'nb';
       if (SUPPORTED.indexOf(code) !== -1) return code;
     }
     return 'en';
